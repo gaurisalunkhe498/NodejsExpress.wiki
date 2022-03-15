@@ -1,4 +1,6 @@
 1. Sign in to your mongoDb Atlas account
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/89430529/158359118-1668660f-8f3c-4739-89df-83cf21bb0b35.png">
+
 
 2. Create a new cluster for the project
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/89430529/158348218-3ae82fc7-3a59-495c-8e0c-9fc24f084efd.png">
