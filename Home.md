@@ -1,6 +1,6 @@
 Welcome to the NodejsExpress wiki!
 Use WebStorm with Git and Heroku and create a NodeJS+Express project.
-
+Heroku URL: https://nodejsexpresswebsystem.herokuapp.com/db
 Screenshots of app running (on localhost as well as on Heroku): https://github.com/gaurisalunkhe498/NodejsExpress/wiki/App-Running
 
 Screenshots of Database Console: https://github.com/gaurisalunkhe498/NodejsExpress/wiki/DataBase-Console
@@ -18,6 +18,7 @@ Step 4: Do "npm start". This will run the server locally.
 Step 5: Push your code to the github repository and make it public.
 
 Step 6: Setup a Heroku account, create a Heroku app, git push heroku master.
+Heroku URL: https://nodejsexpresswebsystem.herokuapp.com/db
 
 
 
